@@ -1,0 +1,12 @@
+node_modules/
+checks/
+*.zip
+/*.jpg
+*.log
+.env*
+*.pem
+*.key
+.vscode/
+.DS_Store
+Thumbs.db
+*.blend1

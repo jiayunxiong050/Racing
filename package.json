@@ -1,0 +1,9 @@
+{
+  "name": "apex-sync-racing",
+  "private": true,
+  "scripts": {
+    "pretest": "node -e \"require('fs').mkdirSync('checks',{recursive:true})\"",
+    "test": "node faces-test.cjs && node broadcast-test.cjs"
+  },
+  "devDependencies": {"playwright": "1.49.1"}
+}
